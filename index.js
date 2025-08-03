@@ -3,6 +3,6 @@ const message = document.getElementById('message');
 
 container.addEventListener('click', function(event) {
     if (event.target.tagName === 'BUTTON') {
-        message.textContent = 'Клікнуто на кнопці: ' + event.target.textContent;
+        message.textContent = 'Клікнуто по кнопці: ' + event.target.textContent;
     }
 });
